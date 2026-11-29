@@ -82,14 +82,7 @@ streamlit run app.py
 
 ---
 
-## ☁️ Deploying on Streamlit Community Cloud
 
-1. Push this repository to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io) and create a new app pointing to `research_ai/app.py` (or root `app.py`).
-3. In **App Settings → Secrets**, paste your API keys using `.streamlit/secrets.toml.example` as a template.
-4. Click **Deploy!**
-
----
 
 ## ⚖️ Academic Integrity & Responsible AI Use
 
